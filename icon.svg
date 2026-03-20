@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="16" fill="#1e1e1e"/>
+  <rect x="4" y="4" width="120" height="120" rx="13" fill="#252526" stroke="#d97757" stroke-width="2"/>
+  <!-- RTL arrow -->
+  <path d="M90 40 L38 40" stroke="#d97757" stroke-width="5" stroke-linecap="round"/>
+  <path d="M50 30 L38 40 L50 50" stroke="#d97757" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Hebrew letter Alef stylized -->
+  <text x="64" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#d97757">א</text>
+  <!-- Subtle code brackets -->
+  <text x="30" y="92" text-anchor="middle" font-family="monospace" font-size="28" fill="#555">&lt;</text>
+  <text x="98" y="92" text-anchor="middle" font-family="monospace" font-size="28" fill="#555">/&gt;</text>
+</svg>

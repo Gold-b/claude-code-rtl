@@ -1,0 +1,75 @@
+{
+  "name": "claude-code-rtl",
+  "displayName": "Claude Code RTL for VS Code",
+  "description": "Adds right-to-left (RTL) text support for Hebrew, Arabic, Persian and other RTL languages in Claude Code's VS Code extension",
+  "version": "1.0.0",
+  "publisher": "GoldB",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Gold-b/claude-code-rtl"
+  },
+  "bugs": {
+    "url": "https://github.com/Gold-b/claude-code-rtl/issues"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "rtl",
+    "right-to-left",
+    "hebrew",
+    "arabic",
+    "persian",
+    "farsi",
+    "urdu",
+    "claude",
+    "claude-code",
+    "anthropic",
+    "bidi",
+    "bidirectional"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "claude-code-rtl.apply",
+        "title": "Apply RTL Patch to Claude Code"
+      },
+      {
+        "command": "claude-code-rtl.remove",
+        "title": "Remove RTL Patch from Claude Code"
+      }
+    ],
+    "configuration": {
+      "title": "Claude Code RTL",
+      "properties": {
+        "claudeCodeRtl.autoApply": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically apply RTL patch when Claude Code extension is installed or updated"
+        },
+        "claudeCodeRtl.inputDirection": {
+          "type": "string",
+          "default": "rtl",
+          "enum": ["rtl", "auto"],
+          "enumDescriptions": [
+            "Always use RTL direction for input area",
+            "Let the browser detect direction from content (unicode-bidi: plaintext)"
+          ],
+          "description": "Text direction for the message input area"
+        }
+      }
+    }
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0"
+  }
+}

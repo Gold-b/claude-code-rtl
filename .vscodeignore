@@ -1,0 +1,8 @@
+.vscode/**
+.git/**
+.github/**
+node_modules/**
+images/before.png
+images/after.png
+fix-claude-rtl.sh
+.gitignore
