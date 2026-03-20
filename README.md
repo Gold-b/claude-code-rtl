@@ -25,24 +25,37 @@ This extension automatically patches Claude Code's CSS to:
 
 ## Installation
 
-### From VS Code Marketplace
-1. Open VS Code
-2. Press `Ctrl+Shift+X` (Extensions)
-3. Search for **"RTL Support for Claude Code"**
-4. Click **Install**
-5. Reload VS Code when prompted
+### Option 1: Download VSIX from GitHub (recommended)
 
-### From VSIX File
-1. Download the `.vsix` file from [Releases](https://github.com/Gold-b/claude-code-rtl/releases)
-2. In VS Code: `Ctrl+Shift+P` → **"Install from VSIX..."**
-3. Select the downloaded file
-4. Reload VS Code
+1. Go to [**Releases**](https://github.com/Gold-b/claude-code-rtl/releases/latest)
+2. Download **`claude-code-rtl-1.0.0.vsix`**
+3. In VS Code: `Ctrl+Shift+P` → type **"Install from VSIX"** → select the downloaded file
+4. Click **Reload Window** when prompted
 
-### Manual (No Extension)
-If you prefer not to install an extension, you can use the standalone script:
+Or install directly from the terminal:
+```bash
+code --install-extension claude-code-rtl-1.0.0.vsix
+```
+
+### Option 2: One-line install via CLI
+
+```bash
+# Download + install in one step
+curl -fsSL https://github.com/Gold-b/claude-code-rtl/releases/latest/download/claude-code-rtl-1.0.0.vsix -o /tmp/claude-code-rtl.vsix && code --install-extension /tmp/claude-code-rtl.vsix
+```
+
+### Option 3: Standalone script (no extension)
+
+If you prefer not to install an extension, use the bash script directly:
 ```bash
 # Download and run once (re-run after Claude Code updates)
 curl -fsSL https://raw.githubusercontent.com/Gold-b/claude-code-rtl/main/fix-claude-rtl.sh | bash
+```
+
+Auto-run on every shell session (add to `~/.bashrc`):
+```bash
+echo '[ -f "$HOME/fix-claude-rtl.sh" ] && bash "$HOME/fix-claude-rtl.sh" --quiet &' >> ~/.bashrc
+curl -fsSL https://raw.githubusercontent.com/Gold-b/claude-code-rtl/main/fix-claude-rtl.sh -o ~/fix-claude-rtl.sh
 ```
 
 ## Usage
